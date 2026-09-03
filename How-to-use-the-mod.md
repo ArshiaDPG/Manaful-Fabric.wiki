@@ -14,3 +14,5 @@ If you wish to know more about data components, I'd recommend [this page](https:
 To use the item, you will need to check if it has enough mana. This is done as follows:
 
 <img width="821" height="565" alt="image" src="https://github.com/user-attachments/assets/5bd46408-ebd3-4e17-b5a8-ff5e46dfcc08" />
+
+[Link to the source code shown](https://github.com/ArshiaDPG/Manaful-Fabric/blob/master/src/main/java/org/digitalpear/manaful/ManaItemDemonstration.java)
